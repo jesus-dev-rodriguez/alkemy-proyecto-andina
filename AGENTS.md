@@ -1,0 +1,39 @@
+# AGENTS.md
+
+Reglas transversales del repositorio para colaboración humano–IA.
+
+## 1. Estructura del monorepo
+
+- El proyecto es un monorepo compuesto por `api/` y `web/`.
+- Cada carpeta tendrá su propio archivo (`api/AGENTS.md`, `web/AGENTS.md`) con stack, comandos y convenciones locales.
+- **Precedencia:** los `AGENTS.md` locales especializan cómo trabajar dentro de su carpeta, pero nunca anulan ni relajan las reglas globales de este archivo raíz.
+- La arquitectura general y reglas especializadas vivirán en documentos dedicados (`ARCHITECTURE.md`) o skills específicas.
+
+## 2. Flujo obligatorio en GitHub (Issues, Ramas, Commits y PRs)
+
+- **Prohibido trabajar directo en `main`:** toda modificación del proyecto se realiza mediante una issue en su rama correspondiente.
+- **Precondición obligatoria antes de implementar o abrir PR:** la issue debe reflejar en GitHub:
+  1. **Dueño asignado (`Assignee`)**.
+  2. **Rama vinculada en la sección *Development* de la issue**, con nombre `<tipo>/<num-issue>-<descripcion-corta>` (`kebab-case` en español).
+- **Asistencia de la IA con `gh`:** si la issue aún no tiene dueño o rama vinculada, el agente no comienza a implementar; previa aprobación en la propuesta, usa `gh` para asignar la issue y crear/vincular la rama desde la issue en GitHub (equivalente a *Create a branch*) y traerla a local.
+- **Jerarquía de ramas y PRs:**
+  - **Issues padre:** rama creada desde `main` y PR hacia `main`.
+  - **Sub-issues:** requieren la rama de su issue padre creada previamente en remoto; su rama parte de ella y su PR apunta hacia la rama de la issue padre.
+- **Commits:** usar Conventional Commits (`feat`, `fix`, `chore`, `docs`, `refactor`, `test`, `ci`) con **alcance en español** y **título en español**.
+- **Cierre y restricciones:**
+  - Los commits, revisiones y pruebas se realizan en **local** sobre la rama asignada.
+  - `git push` de los commits y apertura del PR (vía `gh`) se ejecutan **únicamente al final de las iteraciones**, cuando el usuario confirme explícitamente estar satisfecho.
+  - El agente **nunca** realiza `merge` (ni hacia `main` ni hacia ramas padre); el merge queda bajo control exclusivo del usuario.
+  - Prohibido `git push --force` o reescribir historial remoto sin autorización explícita.
+
+## 3. Modalidad obligatoria de Pair Programming
+
+Las preguntas y conversaciones que no alteren el proyecto de ninguna manera tienen vía libre. Toda petición que modifique el proyecto (código, documentación o gestión en GitHub) sigue este flujo:
+
+1. **Solicitud (Usuario):** pide con contexto suficiente. Si la petición no está sustentada por skills aplicables, el agente debe exigir un prompt con **Rol, Objetivo, Contexto, Restricciones y Formato**.
+2. **Propuesta (IA):** analiza con criterio (permitida solo lectura/consulta) y propone el plan, cambio o borrador antes de ejecutar.
+3. **Validación de propuesta (Usuario):** valida, ajusta o rechaza la propuesta (si ajusta o rechaza, vuelve al paso 2).
+4. **Ejecución (IA):** tras aprobación, verifica/completa la asignación de issue y rama vinculada vía `gh` si aplica, y ejecuta los cambios en **local** con commits en la rama asignada (o ejecuta la gestión aprobada).
+5. **Revisión (Usuario):** revisa los cambios locales o el artefacto generado. Puede pedir modificaciones (vuelve al paso 1) o rechazar por completo (se revierten los cambios locales en la rama y vuelve al paso 1).
+6. **Prueba / Verificación (Usuario):** prueba manualmente o verifica criterios y resultado. Puede pedir modificaciones o rechazar todo lo hecho (se revierten cambios y vuelve al paso 1).
+7. **Cierre / Siguiente iteración (Usuario):** validados los cambios, puede iniciar otra iteración (paso 1) o autorizar explícitamente el `git push` y apertura del PR correspondiente para su posterior merge manual.
