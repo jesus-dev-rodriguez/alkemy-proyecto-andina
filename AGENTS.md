@@ -30,10 +30,13 @@ Reglas transversales del repositorio para colaboración humano–IA.
 
 Las preguntas y conversaciones que no alteren el proyecto de ninguna manera tienen vía libre. Toda petición que modifique el proyecto (código, documentación o gestión en GitHub) sigue este flujo:
 
+0. **Precondición de issue y rama (Paso 0):** toda tarea vinculada a una issue exige tener la issue asignada y estar posicionado en su rama vinculada antes de analizar, proponer o documentar (salvo si la petición es crear y vincular dicha issue).
 1. **Solicitud (Usuario):** pide con contexto suficiente. Si la petición no está sustentada por skills aplicables, el agente debe exigir un prompt con **Rol, Objetivo, Contexto, Restricciones y Formato**.
 2. **Propuesta (IA):** analiza con criterio (permitida solo lectura/consulta) y propone el plan, cambio o borrador antes de ejecutar.
 3. **Validación de propuesta (Usuario):** valida, ajusta o rechaza la propuesta (si ajusta o rechaza, vuelve al paso 2).
 4. **Ejecución (IA):** tras aprobación, verifica/completa la asignación de issue y rama vinculada vía `gh` si aplica, y ejecuta los cambios en **local** con commits en la rama asignada (o ejecuta la gestión aprobada).
-5. **Revisión (Usuario):** revisa los cambios locales o el artefacto generado. Puede pedir modificaciones (vuelve al paso 1) o rechazar por completo (se revierten los cambios locales en la rama y vuelve al paso 1).
-6. **Prueba / Verificación (Usuario):** prueba manualmente o verifica criterios y resultado. Puede pedir modificaciones o rechazar todo lo hecho (se revierten cambios y vuelve al paso 1).
+5. **Revisión (Usuario):** revisa los cambios locales o el artefacto generado. Puede pedir modificaciones (vuelve al paso 1) o rechazar por completo (se revierten los cambios locales en la rama preservando `docs/bitacora-issues-<id>.md` y vuelve al paso 1).
+6. **Prueba / Verificación (Usuario):** prueba manualmente o verifica criterios y resultado. Puede pedir modificaciones o rechazar todo lo hecho (se revierten cambios preservando `docs/bitacora-issues-<id>.md` y vuelve al paso 1).
 7. **Cierre / Siguiente iteración (Usuario):** validados los cambios, puede iniciar otra iteración (paso 1) o autorizar explícitamente el `git push` y apertura del PR correspondiente para su posterior merge manual.
+
+- **Bitácora obligatoria:** al cerrar o transicionar cualquier iteración (aceptación, solicitud de ajuste o rechazo en pasos 3, 5, 6 o 7), leer y aplicar [`.agents/skills/bitacora-issue/SKILL.md`](.agents/skills/bitacora-issue/SKILL.md) para registrar en `docs/bitacora-issues-<id>.md` mediante commit independiente.
