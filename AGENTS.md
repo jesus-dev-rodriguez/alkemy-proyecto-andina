@@ -19,7 +19,7 @@ Reglas transversales del repositorio para colaboración humano–IA.
 - **Jerarquía de ramas y PRs:**
   - **Issues padre:** rama creada desde `main` y PR hacia `main`.
   - **Sub-issues:** requieren la rama de su issue padre creada previamente en remoto; su rama parte de ella y su PR apunta hacia la rama de la issue padre.
-- **Commits:** usar Conventional Commits (`feat`, `fix`, `chore`, `docs`, `refactor`, `test`, `ci`) con **alcance en español** y **título en español**.
+- **Commits (disparador obligatorio):** antes de ejecutar cualquier `git commit`, leer y aplicar [`.agents/skills/commits-granulares/SKILL.md`](.agents/skills/commits-granulares/SKILL.md) (Conventional Commits en español con tildes, máximo 1 archivo por commit, orden ascendente de dependencias y cuerpo obligatorio).
 - **Cierre y restricciones:**
   - Los commits, revisiones y pruebas se realizan en **local** sobre la rama asignada.
   - `git push` de los commits y apertura del PR (vía `gh`) se ejecutan **únicamente al final de las iteraciones**, cuando el usuario confirme explícitamente estar satisfecho.
