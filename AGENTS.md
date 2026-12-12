@@ -19,6 +19,7 @@ Reglas transversales del repositorio para colaboración humano–IA.
 - **Jerarquía de ramas y PRs:**
   - **Issues padre:** rama creada desde `main` y PR hacia `main`.
   - **Sub-issues:** requieren la rama de su issue padre creada previamente en remoto; su rama parte de ella y su PR apunta hacia la rama de la issue padre.
+- **Preparación y revisión de PRs:** después de implementar y al preparar/revisar un PR, se pueden usar [`.agents/skills/describir-pr/SKILL.md`](.agents/skills/describir-pr/SKILL.md) para su descripción y [`.agents/skills/revisar-pr/SKILL.md`](.agents/skills/revisar-pr/SKILL.md) para analizar el diff antes del merge. Estas skills no son requisitos durante el desarrollo. Sus resultados son insumos: las personas conservan las decisiones de aprobar, solicitar cambios y fusionar.
 - **Commits (disparador obligatorio):** antes de ejecutar cualquier `git commit`, leer y aplicar [`.agents/skills/commits-granulares/SKILL.md`](.agents/skills/commits-granulares/SKILL.md) (Conventional Commits en español con tildes, máximo 1 archivo por commit, orden ascendente de dependencias y cuerpo obligatorio).
 - **Cierre y restricciones:**
   - Los commits, revisiones y pruebas se realizan en **local** sobre la rama asignada.
