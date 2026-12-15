@@ -24,14 +24,14 @@ description: >-
 
 Registrar las decisiones únicamente al recibir la respuesta del usuario (pasos 3, 5, 6 o 7 de `AGENTS.md`). Cuando el usuario pida un refinamiento, primero cerrar la iteración anterior como `🟡 ajustado` y después añadir una entrada separada para la nueva petición, sin decisión, antes de presentar la propuesta. Esta entrada pendiente registra una solicitud explícita; no es una decisión ni se modifica después.
 
-- **`🟢 aceptado`:** el usuario valida la propuesta o los cambios, cierra la iteración o inicia una nueva petición independiente.
+- **`🟢 aceptado`:** el usuario valida la propuesta o los cambios, cierra la iteración o inicia una nueva petición independiente. Registrar solo después de recibir su justificación explícita.
 - **`🟡 ajustado`:** el usuario acepta parcialmente los cambios o propuesta, pero solicita refinarlos. Cerrar la iteración actual como `🟡 ajustado` **antes** de proponer o ejecutar el ajuste; después registrar la petición de refinamiento en una entrada pendiente sin decisión.
 - **`🔴 descartado`:** el usuario rechaza por completo la propuesta o los cambios realizados.
 
 ### Regla de bloqueo por falta de justificación
 
-- En `🟡 ajustado` y `🔴 descartado`, el campo `Por qué` debe contener el motivo explícito del usuario.
-- Si el usuario rechaza o solicita ajuste sin justificar, **detener el cierre del registro** y preguntar el porqué antes de escribir la bitácora y continuar. Prohibido inferir o inventar el motivo.
+- En todos los estados (`🟢 aceptado`, `🟡 ajustado` y `🔴 descartado`), el campo `Por qué` debe contener la justificación explícita del usuario.
+- Si el usuario valida, rechaza o solicita ajustes sin justificar, o su motivo no es claro, **detener el cierre del registro** y preguntarle el porqué antes de escribir la bitácora y continuar. Prohibido inferir o inventar el motivo.
 
 ## 3. Escritura escalable (`O(1)` append-only)
 
