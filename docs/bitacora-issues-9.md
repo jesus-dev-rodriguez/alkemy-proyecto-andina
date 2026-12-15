@@ -35,3 +35,12 @@
 - Decisión: 🟢 aceptado
 - Por qué: La IA respondio correctamente la pregunta de validacion.
 - Cómo lo verificamos: Revisión de la explicación del flujo de modificación posterior a la ejecución.
+
+## 2026-12-15 · Validación de los cambios de refinamiento (#9)
+- Quién: jesus-rodriguez
+- Herramienta: Copilot
+- Prompt (resumido o link a la skill): Revisar el flujo de refinamientos en `AGENTS.md` y la skill, y corregir la bitácora.
+- Qué propuso la IA: Separar cierres con decisión, peticiones reales pendientes y decisiones posteriores; retirar la entrada pendiente no verificada.
+- Decisión: 🟢 aceptado
+- Por qué: revision de codiog
+- Cómo lo verificamos: Revisión del usuario.
