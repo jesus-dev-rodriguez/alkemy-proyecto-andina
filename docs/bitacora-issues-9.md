@@ -17,3 +17,12 @@
 - Decisión: 🟡 ajustado
 - Por qué: Puede existir contradicciones entre el agents.md y la skill de la bitacora.
 - Cómo lo verificamos: Revisión comparativa de `AGENTS.md` y `.agents/skills/bitacora-issue/SKILL.md`.
+
+## 2026-12-15 · Rechazo de los cambios de Pair Programming (#9)
+- Quién: jesus-rodriguez
+- Herramienta: Copilot
+- Prompt (resumido o link a la skill): Rechazar los cambios y revertirlos, preservando la bitácora.
+- Qué propuso la IA: Diferenciar las rutas de solicitudes en `AGENTS.md` y alinear la regla de justificación de la skill de bitácora.
+- Decisión: 🔴 descartado
+- Por qué: Se registro una nueva bitacora como ajustada cuando el nuevo registro no tiene estado y el registro anterior la decision es ajustado por que esa decision se ajusto, el nuevo registro debe registrar, la nueva peticion (de refinamiento) sin estado por que no haz propuesto.
+- Cómo lo verificamos: Reversión de `AGENTS.md` y `.agents/skills/bitacora-issue/SKILL.md`; revisión del historial de bitácora.
