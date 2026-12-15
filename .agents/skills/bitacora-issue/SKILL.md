@@ -24,14 +24,14 @@ description: >-
 
 Registrar únicamente al recibir la decisión del usuario (pasos 3, 5, 6 o 7 de `AGENTS.md`). Nunca escribir registros especulativos antes de su respuesta.
 
-- **`🟢 aceptado`:** el usuario valida la propuesta o los cambios, cierra la iteración o inicia una nueva petición independiente. Registrar solo después de recibir su justificación explícita.
+- **`🟢 aceptado`:** el usuario valida la propuesta o los cambios, cierra la iteración o inicia una nueva petición independiente.
 - **`🟡 ajustado`:** el usuario acepta parcialmente los cambios o propuesta, pero solicita refinarlos. Cerrar la iteración actual como `🟡 ajustado` **antes** de proponer o ejecutar el ajuste.
 - **`🔴 descartado`:** el usuario rechaza por completo la propuesta o los cambios realizados.
 
 ### Regla de bloqueo por falta de justificación
 
-- En todos los estados (`🟢 aceptado`, `🟡 ajustado` y `🔴 descartado`), el campo `Por qué` debe contener la justificación explícita del usuario.
-- Si el usuario valida, rechaza o solicita ajustes sin justificar, o su motivo no es claro, **detener el cierre del registro** y preguntarle el porqué antes de escribir la bitácora y continuar. Prohibido inferir o inventar el motivo.
+- En `🟡 ajustado` y `🔴 descartado`, el campo `Por qué` debe contener el motivo explícito del usuario.
+- Si el usuario rechaza o solicita ajuste sin justificar, **detener el cierre del registro** y preguntar el porqué antes de escribir la bitácora y continuar. Prohibido inferir o inventar el motivo.
 
 ## 3. Escritura escalable (`O(1)` append-only)
 
@@ -58,6 +58,6 @@ Usar exactamente esta estructura dejando en cada campo solo el valor aplicable a
 - Prompt (resumido o link a la skill): <resumen de la petición o link a skill>
 - Qué propuso la IA: <resumen breve de la propuesta o cambio>
 - Decisión: <🟢 aceptado | 🟡 ajustado | 🔴 descartado>
-- Por qué: <justificación explícita confirmada por el usuario>
+- Por qué: <justificación confirmada por el usuario o motivo de validación>
 - Cómo lo verificamos: <test | review | prueba manual | n/a>
 ```
