@@ -27,14 +27,6 @@
 - Por qué: Se registro una nueva bitacora como ajustada cuando el nuevo registro no tiene estado y el registro anterior la decision es ajustado por que esa decision se ajusto, el nuevo registro debe registrar, la nueva peticion (de refinamiento) sin estado por que no haz propuesto.
 - Cómo lo verificamos: Reversión de `AGENTS.md` y `.agents/skills/bitacora-issue/SKILL.md`; revisión del historial de bitácora.
 
-## 2026-12-15 · Petición de refinamiento pendiente (#9)
-- Quién: jesus-rodriguez
-- Herramienta: Copilot
-- Prompt (resumido o link a la skill): Reflejar la nueva petición de refinamiento sin asignar una decisión antes de presentar una propuesta.
-- Qué propuso la IA: Sin propuesta todavía; la petición queda pendiente de análisis.
-- Por qué: Aún no se ha presentado una propuesta para esta nueva petición.
-- Cómo lo verificamos: n/a
-
 ## 2026-12-15 · Validación de flujo para refinamientos (#9)
 - Quién: jesus-rodriguez
 - Herramienta: Copilot
