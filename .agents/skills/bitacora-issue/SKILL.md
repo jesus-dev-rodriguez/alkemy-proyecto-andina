@@ -22,10 +22,10 @@ description: >-
 
 ## 2. Máquina de estados y reglas de cierre
 
-Registrar únicamente al recibir la decisión del usuario (pasos 3, 5, 6 o 7 de `AGENTS.md`). Nunca escribir registros especulativos antes de su respuesta.
+Registrar las decisiones únicamente al recibir la respuesta del usuario (pasos 3, 5, 6 o 7 de `AGENTS.md`). Cuando el usuario pida un refinamiento, primero cerrar la iteración anterior como `🟡 ajustado` y después añadir una entrada separada para la nueva petición, sin decisión, antes de presentar la propuesta. Esta entrada pendiente registra una solicitud explícita; no es una decisión ni se modifica después.
 
 - **`🟢 aceptado`:** el usuario valida la propuesta o los cambios, cierra la iteración o inicia una nueva petición independiente.
-- **`🟡 ajustado`:** el usuario acepta parcialmente los cambios o propuesta, pero solicita refinarlos. Cerrar la iteración actual como `🟡 ajustado` **antes** de proponer o ejecutar el ajuste.
+- **`🟡 ajustado`:** el usuario acepta parcialmente los cambios o propuesta, pero solicita refinarlos. Cerrar la iteración actual como `🟡 ajustado` **antes** de proponer o ejecutar el ajuste; después registrar la petición de refinamiento en una entrada pendiente sin decisión.
 - **`🔴 descartado`:** el usuario rechaza por completo la propuesta o los cambios realizados.
 
 ### Regla de bloqueo por falta de justificación
@@ -47,9 +47,9 @@ Registrar únicamente al recibir la decisión del usuario (pasos 3, 5, 6 o 7 de 
    - Primero revertir únicamente los archivos afectados por el cambio rechazado (sin tocar ni revertir `docs/bitacora-issues-<id>.md`).
    - Después escribir el registro `🔴 descartado` en `docs/bitacora-issues-<id>.md` y crear su commit independiente.
 
-## 5. Plantilla obligatoria
+## 5. Plantillas obligatorias
 
-Usar exactamente esta estructura dejando en cada campo solo el valor aplicable a la iteración:
+Para una decisión del usuario, usar exactamente esta estructura dejando en cada campo solo el valor aplicable a la iteración:
 
 ```markdown
 ## YYYY-MM-DD · <título corto de la iteración> (#<id>)
@@ -58,6 +58,18 @@ Usar exactamente esta estructura dejando en cada campo solo el valor aplicable a
 - Prompt (resumido o link a la skill): <resumen de la petición o link a skill>
 - Qué propuso la IA: <resumen breve de la propuesta o cambio>
 - Decisión: <🟢 aceptado | 🟡 ajustado | 🔴 descartado>
-- Por qué: <justificación confirmada por el usuario o motivo de validación>
+- Por qué: <justificación explícita confirmada por el usuario>
 - Cómo lo verificamos: <test | review | prueba manual | n/a>
 ```
+
+Para registrar una nueva petición de refinamiento después de cerrar la iteración anterior como `🟡 ajustado`, añadir esta entrada antes de presentar la propuesta. No incluir campos `Decisión` ni `Por qué`, porque todavía no existe una decisión que cerrar:
+
+```markdown
+## YYYY-MM-DD · Petición pendiente: <título corto> (#<id>)
+- Quién: <nombre>
+- Herramienta: <Copilot | Cursor | Antigravity>
+- Prompt (resumido o link a la skill): <resumen de la nueva petición>
+- Qué propuso la IA: Pendiente de propuesta.
+```
+
+Cuando el usuario responda a la propuesta, añadir una entrada de decisión independiente con su estado y justificación explícita. No editar la entrada pendiente ni los registros anteriores.
