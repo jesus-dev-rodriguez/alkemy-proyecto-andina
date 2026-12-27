@@ -56,3 +56,12 @@
 - Decisión: 🟢 aceptado
 - Por qué: Se aprueba centrar la skill en las reglas de negocio que los agentes desconocen (sin estructura irrelevante de GraphQL) y definir la automatización de estados Por hacer, En curso, En revisión y Hecho.
 - Cómo lo verificamos: Confirmación explícita del usuario y verificación posterior en Project #7 y SKILL.md.
+
+## 2026-12-27 · Aprobación de automatización local vía gh sin secretos (#13)
+- Quién: jesus-rodriguez
+- Herramienta: Antigravity
+- Prompt (resumido o link a la skill): Elegir alternativa sin secretos en el repositorio para automatizar los 4 estados del Kanban.
+- Qué propuso la IA: Descartar el workflow de GitHub Actions con PAT secreto y automatizar las transiciones mediante gh en los hitos del flujo junto con los built-in workflows nativos del Project.
+- Decisión: 🟢 aceptado
+- Por qué: Automatiza la gestión del proyecto sin exponer puntos de seguridad.
+- Cómo lo verificamos: Confirmación explícita del usuario y actualización de SKILL.md.
