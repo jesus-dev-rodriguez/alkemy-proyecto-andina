@@ -8,3 +8,12 @@
 - Decisión: 🟢 aceptado
 - Por qué: Cumple con lo estipulado en la issue, no interfiere con el workflow original y usa herramientas automáticas para su gestión con gh.
 - Cómo lo verificamos: Revisión de la propuesta contra los criterios de la issue #13.
+
+## 2026-12-27 · Ajuste de plan inicial y acuerdos (#13)
+- Quién: jesus-rodriguez
+- Herramienta: Antigravity
+- Prompt (resumido o link a la skill): Revisión de los cambios iniciales de docs/plan.md, acuerdos y ejecución de GitHub Project.
+- Qué propuso la IA: Inicializar docs/plan.md con Sprint 1 y 2 pendientes, incluir la regla de revisión de PR por otra persona y dejar pendiente la prueba del GitHub Project por falta del scope project.
+- Decisión: 🟡 ajustado
+- Por qué: No se definieron Sprint 1 ni Sprint 2, el desarrollador trabaja solo (no aplica revisión de PR por otra persona), corresponde definir el Sprint 0 con las issues ya resueltas y ya se habilitó el scope project en gh.
+- Cómo lo verificamos: Revisión manual del usuario sobre docs/plan.md y actualización de permisos en gh auth.
