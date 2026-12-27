@@ -95,19 +95,20 @@ Todo `docs/plan.md` gestionado por esta skill debe conservar exactamente estas c
 5. **Trazabilidad issue ↔ PR:**
    - Verificar que cada historia tenga un issue en el Project y que los PRs queden enlazados a su issue (mediante `Closes #<id>` o rama vinculada en *Development*).
 
-### Configuración guiada en la interfaz web (fuera del alcance de `gh project`)
+### Vista Kanban, estados y automatización
 
-La CLI `gh project` no expone flags para configurar vistas de tablero, renombrar columnas por defecto de `Status` ni activar los *workflows* automáticos integrados de GitHub Projects v2. Tras ejecutar los pasos por CLI, abrir el proyecto (`gh project view <num> --owner <owner> --web`) y verificar con el usuario:
-
-1. **Vista de tablero (*Board*):** crear o ajustar la vista principal en modo tablero agrupada por el campo `Status`.
-2. **Columnas por estado:** confirmar las columnas `Por hacer`, `En curso`, `En revisión` y `Hecho`.
-3. **Workflows automáticos (*Built-in workflows*):**
-   - Ítem añadido al proyecto → `Por hacer`.
-   - Issue o PR asignado / en progreso o PR abierto → `En curso` / `En revisión` según las transiciones disponibles en el flujo del equipo.
-   - Issue cerrado o PR fusionado → `Hecho`.
+1. **Vista Kanban:** configurar la vista principal del Project en modo tablero/Kanban agrupada por `Status`, usando `gh` (incluida la API de GitHub vía `gh` cuando los subcomandos `gh project` no cubran vistas o edición de columnas).
+2. **Columnas de `Status` y reglas de transición:**
+   - `Por hacer`: toda issue por asignar.
+   - `En curso`: toda issue asignada (sin PR abierto en espera de aprobación).
+   - `En revisión`: toda issue con PR abierto en espera de aprobación.
+   - `Hecho`: toda issue mergeada a su rama padre.
+3. **Automatización de cambios de estado:**
+   - Los *built-in workflows* de GitHub Projects v2 no cubren eventos de asignación/desasignación de issues ni distinguen todas estas transiciones; automatizar el movimiento entre columnas mediante un workflow de GitHub Actions en el repositorio (en proyectos pertenecientes a una cuenta personal, requiere un secreto con scope `project`).
+   - Dejar para verificación visual en la interfaz web únicamente lo que el API no exponga (como la agrupación del tablero si no queda aplicada o el mapeo de destino de los *built-in workflows*).
 
 ## 4. Checklist de verificación
 
 - [ ] `docs/plan.md` conserva las cinco secciones de la plantilla y no contiene datos inventados.
 - [ ] Todos los enlaces a issues y PRs en `docs/plan.md` corresponden a elementos reales del repositorio.
-- [ ] Si se modificó el GitHub Project, se verificaron vínculo al repo, campos e ítems con `gh project` y se confirmó con el usuario el checklist de tablero y workflows en UI.
+- [ ] El Project cuenta con vista Kanban, las 4 columnas de `Status` (`Por hacer`, `En curso`, `En revisión`, `Hecho`), campos propios e ítems sincronizados mediante `gh`.
