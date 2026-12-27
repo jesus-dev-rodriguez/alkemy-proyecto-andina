@@ -17,3 +17,9 @@
 - Decisión: 🟡 ajustado
 - Por qué: No se definieron Sprint 1 ni Sprint 2, el desarrollador trabaja solo (no aplica revisión de PR por otra persona), corresponde definir el Sprint 0 con las issues ya resueltas y ya se habilitó el scope project en gh.
 - Cómo lo verificamos: Revisión manual del usuario sobre docs/plan.md y actualización de permisos en gh auth.
+
+## 2026-12-27 · Petición pendiente: Definir Sprint 0, ajustar acuerdos y configurar Project (#13)
+- Quién: jesus-rodriguez
+- Herramienta: Antigravity
+- Prompt (resumido o link a la skill): Quitar Sprint 1 y 2, quitar la regla de revisión de PR por otra persona, definir Sprint 0 con el flujo de agentes y sus issues resueltas, y crear/configurar el GitHub Project con gh.
+- Qué propuso la IA: Pendiente de propuesta.
