@@ -32,3 +32,12 @@
 - Decisión: 🟢 aceptado
 - Por qué: La propuesta es correcta dejando el formato genérico de sprint en la skill, cargando los datos reales del desarrollador y sin asignar estimación/complejidad a las issues del Sprint 0 porque son configuraciones y no historias de usuario.
 - Cómo lo verificamos: Revisión de la propuesta ajustada por el usuario.
+
+## 2026-12-27 · Ajuste sobre vista Kanban en el Project (#13)
+- Quién: jesus-rodriguez
+- Herramienta: Antigravity
+- Prompt (resumido o link a la skill): Revisión de los cambios y checklist del GitHub Project #7.
+- Qué propuso la IA: Actualizar la skill y docs/plan.md con Sprint 0, configurar el Project #7 con gh project y dejar en checklist de UI el cambio a vista Board y columnas.
+- Decisión: 🟡 ajustado
+- Por qué: El usuario indicó la corrección de que en el Project se busca explícitamente una vista Kanban.
+- Cómo lo verificamos: Revisión manual del usuario sobre la entrega del Project #7.
