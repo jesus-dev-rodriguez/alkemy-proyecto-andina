@@ -47,3 +47,12 @@
 - Herramienta: Antigravity
 - Prompt (resumido o link a la skill): Corrección para que el GitHub Project tenga una vista Kanban (y reflejarlo en la skill si corresponde).
 - Qué propuso la IA: Pendiente de propuesta.
+
+## 2026-12-27 · Aprobación de vista Kanban y reglas de negocio en skill (#13)
+- Quién: jesus-rodriguez
+- Herramienta: Antigravity
+- Prompt (resumido o link a la skill): Aprobar ajuste de vista Kanban y reglas de negocio en SKILL.md definiendo transición de los 4 estados.
+- Qué propuso la IA: Configurar vista Kanban con columnas en español en el Project #7 y actualizar SKILL.md para automatizar tablero y columnas sin sobrecargarla con detalles técnicos de GraphQL.
+- Decisión: 🟢 aceptado
+- Por qué: Se aprueba centrar la skill en las reglas de negocio que los agentes desconocen (sin estructura irrelevante de GraphQL) y definir la automatización de estados Por hacer, En curso, En revisión y Hecho.
+- Cómo lo verificamos: Confirmación explícita del usuario y verificación posterior en Project #7 y SKILL.md.
