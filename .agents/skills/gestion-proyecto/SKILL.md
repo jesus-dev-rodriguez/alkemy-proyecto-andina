@@ -104,7 +104,7 @@ Todo `docs/plan.md` gestionado por esta skill debe conservar exactamente estas c
    - `En revisión`: toda issue con PR abierto en espera de aprobación.
    - `Hecho`: toda issue mergeada a su rama padre.
 3. **Automatización de cambios de estado:**
-   - Los *built-in workflows* de GitHub Projects v2 no cubren eventos de asignación/desasignación de issues ni distinguen todas estas transiciones; automatizar el movimiento entre columnas mediante un workflow de GitHub Actions en el repositorio (en proyectos pertenecientes a una cuenta personal, requiere un secreto con scope `project`).
+   - Combinar los *built-in workflows* nativos del Project con la actualización automática vía `gh` ejecutada por el agente en los hitos del flujo (creación de issue sin asignar, asignación/rama vinculada en Paso 0, apertura de PR en espera de aprobación y merge/cierre), sin almacenar PATs ni secretos en el repositorio.
    - Dejar para verificación visual en la interfaz web únicamente lo que el API no exponga (como la agrupación del tablero si no queda aplicada o el mapeo de destino de los *built-in workflows*).
 
 ## 4. Checklist de verificación
