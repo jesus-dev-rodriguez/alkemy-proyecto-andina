@@ -23,3 +23,12 @@
 - Herramienta: Antigravity
 - Prompt (resumido o link a la skill): Quitar Sprint 1 y 2, quitar la regla de revisión de PR por otra persona, definir Sprint 0 con el flujo de agentes y sus issues resueltas, y crear/configurar el GitHub Project con gh.
 - Qué propuso la IA: Pendiente de propuesta.
+
+## 2026-12-27 · Aprobación de ajuste para Sprint 0, acuerdos y Project (#13)
+- Quién: jesus-rodriguez
+- Herramienta: Antigravity
+- Prompt (resumido o link a la skill): Confirmar propuesta ajustada, aportar datos de equipo y confirmar que no se asigna estimación a tareas de configuración.
+- Qué propuso la IA: Flexibilizar plantilla en SKILL.md, definir Sprint 0 con issues reales y acuerdos para desarrollador único en docs/plan.md, y configurar GitHub Project con gh project.
+- Decisión: 🟢 aceptado
+- Por qué: La propuesta es correcta dejando el formato genérico de sprint en la skill, cargando los datos reales del desarrollador y sin asignar estimación/complejidad a las issues del Sprint 0 porque son configuraciones y no historias de usuario.
+- Cómo lo verificamos: Revisión de la propuesta ajustada por el usuario.
