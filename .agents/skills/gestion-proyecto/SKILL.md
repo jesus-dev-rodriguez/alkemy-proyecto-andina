@@ -37,14 +37,12 @@ Todo `docs/plan.md` gestionado por esta skill debe conservar exactamente estas c
 |---|---|---|---|---|
 
 ## Sprints
-- Sprint 1 (del … al …): …
-- Sprint 2 (del … al …): …
+- Sprint <N> (<fechas o estado>): <objetivo>
 
 ## Acuerdos del equipo
 - Ramas: `<tipo>/<num-issue>-<descripcion-corta>` (usar `feature/<num-issue>-<descripcion-corta>` para historias funcionales)
-- Todo PR tiene al menos una revisión de otra persona
 - Nadie mergea con el pipeline en rojo
-- Reunión de seguimiento: …
+- Acuerdos multi-persona (incluir cuando haya más de un integrante): todo PR tiene al menos una revisión de otra persona y reunión de seguimiento acordada
 
 ## Riesgos y cómo los manejamos
 | Riesgo | Qué hacemos si pasa |
@@ -55,11 +53,11 @@ Todo `docs/plan.md` gestionado por esta skill debe conservar exactamente estas c
 
 1. **Inicializar `docs/plan.md`:**
    - Si el archivo no existe, crearlo usando la plantilla oficial.
-   - Cargar únicamente los integrantes, fechas de sprint, cadencia de reunión y riesgos confirmados por el usuario.
+   - Cargar únicamente los integrantes, sprints, acuerdos aplicables y riesgos confirmados por el usuario.
    - Consultar issues existentes con `gh issue list --state all` antes de poblar el backlog.
 2. **Actualizar `Backlog priorizado`:**
    - Verificar cada historia contra GitHub (`gh issue view <id>`) para confirmar número, título, estado y enlace real.
-   - Mantener la estimación alineada con el campo del Project (`S`, `M` o `L`), el responsable asignado y el sprint correspondiente.
+   - Mantener la estimación alineada con el campo del Project (`S`, `M` o `L`) en historias de usuario; dejar `—` en tareas técnicas o de configuración que no sean historias.
 3. **Actualizar `Sprints`, `Acuerdos del equipo` y `Riesgos`:**
    - Registrar fechas y objetivos reales por sprint.
    - Preservar los acuerdos mínimos del equipo y no contradecir `AGENTS.md`.
