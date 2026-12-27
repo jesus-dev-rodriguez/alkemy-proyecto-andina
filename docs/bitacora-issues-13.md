@@ -41,3 +41,9 @@
 - Decisión: 🟡 ajustado
 - Por qué: El usuario indicó la corrección de que en el Project se busca explícitamente una vista Kanban.
 - Cómo lo verificamos: Revisión manual del usuario sobre la entrega del Project #7.
+
+## 2026-12-27 · Petición pendiente: Configurar vista Kanban en Project (#13)
+- Quién: jesus-rodriguez
+- Herramienta: Antigravity
+- Prompt (resumido o link a la skill): Corrección para que el GitHub Project tenga una vista Kanban (y reflejarlo en la skill si corresponde).
+- Qué propuso la IA: Pendiente de propuesta.
