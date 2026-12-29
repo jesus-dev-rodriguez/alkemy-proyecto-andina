@@ -17,7 +17,7 @@
 | 7 | [#9 · chore(agentes): unificar enrutamiento y flujo de Pair Programming](https://github.com/jesus-dev-rodriguez/alkemy-proyecto-andina/issues/9) | — | @jesus-dev-rodriguez | Sprint 0 |
 | 8 | [#13 · chore(agentes): incorporar skill de gestión de proyecto y plan de trabajo](https://github.com/jesus-dev-rodriguez/alkemy-proyecto-andina/issues/13) | — | @jesus-dev-rodriguez | Sprint 0 |
 | 9 | [#15 · chore(agentes): incorporar skill para redactar historias de usuario](https://github.com/jesus-dev-rodriguez/alkemy-proyecto-andina/issues/15) | — | @jesus-dev-rodriguez | Sprint 0 |
-| 10 | [#16 · docs(plan): redactar brief de requerimientos en docs/brief.md](https://github.com/jesus-dev-rodriguez/alkemy-proyecto-andina/issues/16) | — | — | Sprint 0 |
+| 10 | [#16 · docs(plan): redactar brief de requerimientos en docs/brief.md](https://github.com/jesus-dev-rodriguez/alkemy-proyecto-andina/issues/16) | — | @jesus-dev-rodriguez | Sprint 0 |
 | 11 | [#17 · chore(agentes): alinear regla de merge, gestión de proyecto y plan.md](https://github.com/jesus-dev-rodriguez/alkemy-proyecto-andina/issues/17) | — | @jesus-dev-rodriguez | Sprint 0 |
 
 ## Sprints
